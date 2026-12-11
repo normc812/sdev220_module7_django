@@ -9,4 +9,5 @@ Django Girls blog extended with:
 - Homework: create comment model - comments with approve and remove
 - Domain: read only
 
-Live site: https://normcb812.pythonanywhere.com
+Live site: https://normcb812.pythonanywhere.com  NOT ACTIVE -- I AM WORKING ON FINAL PROJECT THERE
+ONLY ONE WEBSITE ACTIVE AT A TIME FOR FREE ACCOUNT
